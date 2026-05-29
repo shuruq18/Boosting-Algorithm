@@ -7,6 +7,7 @@ A comparative study of three popular boosting ensemble methods — AdaBoost, Gra
 ## Overview
 
 This project implements and compares three boosting algorithms for multi-class classification. Boosting is an ensemble technique that builds models sequentially, where each new model focuses on correcting the errors of the previous one. All three classifiers are trained and evaluated on the same dataset split to allow direct performance comparison.
+http://localhost:8888/notebooks/Desktop/other/Boosting_algorithms_ML.ipynb
 
 ---
 
